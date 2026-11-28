@@ -1,0 +1,276 @@
+
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title> Επανάληψη και εμπέδωση </title>
+
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f1ff;
+      color: #252447;
+    }
+
+    header {
+      background: linear-gradient(120deg, #6542db, #b458ce);
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    header h1 {
+      font-size: 34px;
+      margin: 0 0 12px;
+    }
+
+    header p {
+      font-size: 16px;
+      margin: 8px 0;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 0 20px;
+    }
+
+    h2 {
+      color: #6542db;
+      font-size: 22px;
+    }
+
+    .video-section {
+      text-align: center;
+      margin-bottom: 35px;
+    }
+
+    .video-section h2 {
+      margin-bottom: 18px;
+    }
+
+    .video-container {
+      width: 100%;
+      max-width: 650px;
+      aspect-ratio: 16 / 9;
+      margin: 0 auto;
+      overflow: hidden;
+      border-radius: 16px;
+      background: #17142d;
+      box-shadow: 0 8px 24px #30205a20;
+    }
+
+    .video-container iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+      display: block;
+    }
+
+    .games-title {
+      margin-bottom: 18px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 20px;
+      padding: 25px;
+      box-shadow: 0 8px 24px #30205a12;
+    }
+
+    .card h3 {
+      margin-top: 0;
+    }
+
+    .card p {
+      line-height: 1.6;
+      min-height: 75px;
+    }
+
+    .button {
+      display: inline-block;
+      background: #6542db;
+      color: white;
+      text-decoration: none;
+      padding: 14px 22px;
+      border-radius: 12px;
+      font-weight: bold;
+    }
+
+    .button:hover {
+      background: #5030ba;
+    }
+
+    @media (max-width: 700px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+
+      header h1 {
+        font-size: 28px;
+      }
+
+      .video-container {
+        max-width: 100%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1> Επανάληψη των ομαλών ρημάτων στα ιταλικά </h1>
+    <p>Τα ρήματα σε -ARE, -ERE e -IRE</p>
+  </header>
+
+  <main>
+
+    <!-- ΒΙΝΤΕΟ ΣΤΟ ΚΕΝΤΡΟ -->
+    <section class="video-section">
+
+      <h2>🎬 Δες το βιντεομάθημά μας!</h2>
+
+      <div class="video-container">
+        <iframe
+          src="https://www.youtube.com/embed/BKLYVbYM6wI"
+          title="6η Διδασκαλία - Ripasso dei verbi regolari"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen>
+        </iframe>
+      </div>
+
+    </section>
+
+    <!-- ΠΑΙΧΝΙΔΙΑ -->
+    <section>
+
+      <h2 class="games-title">🎮 Μαθαίνω παίζοντας</h2>
+
+      <div class="grid">
+
+        <div class="card">
+          <h3> Il serpente dei verbi regolari</h3>
+
+          <p>
+            Παίξε με το φιδάκι και δοκίμασε
+            τις γνώσεις σου στα ιταλικά ρήματα!
+          </p>
+
+          <a class="button"
+             href="https://a1it.my.canva.site/il-serpente-dei-verbi-regolari"
+             target="_blank"
+             rel="noopener noreferrer">
+            ▶ Παίξε τώρα
+          </a>
+        </div>
+
+        <div class="card">
+          <h3> Escape Room: Il Colosseo</h3>
+
+          <p>
+            Μπες στο Κολοσσαίο, λύσε γρίφους
+            και ολοκλήρωσε την αποστολή σου!
+          </p>
+
+          <a class="button"
+             href="https://silital-cris.github.io/italiano-giochi/colosseo/"
+             target="_blank"
+             rel="noopener noreferrer">
+            ▶ Ξεκίνα την αποστολή
+          </a>
+        </div>
+
+        <div class="card">
+          <h3>💰 Chi vuol essere milionario?</h3>
+
+          <p>
+            Είσαι έτοιμος για την πρόκληση;
+            Απάντησε σε 15 ερωτήσεις για τις τρεις
+            συζυγίες και κέρδισε 100.000 €!
+          </p>
+
+          <a class="button"
+             href="Milionario_verbi_v10.html"
+             target="_blank"
+             rel="noopener noreferrer">
+            ▶ Παίξε τώρα
+          </a>
+        </div>
+
+        <div class="card">
+          <h3>🚗 Giro d’Italia</h3>
+
+          <p>
+            Ταξίδεψε στην Ιταλία με ένα Fiat 500!
+            Επισκέψου 7 πόλεις, ανακάλυψε τα μνημεία τους,
+            εξασκήσου στα ρήματα και κέρδισε το δίπλωμά σου!
+          </p>
+
+          <a class="button"
+             href="Giro_d_Italia_v10.html"
+             target="_blank"
+             rel="noopener noreferrer">
+            ▶ Ξεκίνα το ταξίδι
+          </a>
+        </div>
+
+        <div class="card">
+          <h3>🔐 MISSIONE SEGRETA – Il mistero dei verbi</h3>
+
+          <p>
+            Γίνε μυστικός πράκτορας!
+            Ολοκλήρωσε 7 μυστικές αποστολές,
+            αποκρυπτογράφησε τον κωδικό,
+            ανακάλυψε τις κλεμμένες καταλήξεις
+            και απόκτησε την ταυτότητα του
+            μυστικού πράκτορα!
+          </p>
+
+          <a class="button"
+             href="Missione_Segreta_v6.html"
+             target="_blank"
+             rel="noopener noreferrer">
+            ▶ Ξεκίνα την αποστολή
+          </a>
+        </div>
+
+        <div class="card">
+          <h3>🍕 La Pizzeria dei Verbi</h3>
+
+          <p>
+            Γίνε ο σεφ μιας ιταλικής πιτσαρίας!
+            Ετοίμασε 7 διαφορετικές πίτσες
+            συμπληρώνοντας τις σωστές καταλήξεις
+            των ιταλικών ρημάτων.
+            Πρόσεχε μην καούν οι πίτσες σου!
+          </p>
+
+          <a class="button"
+             href="Pizzeria_dei_Verbi.html"
+             target="_blank"
+             rel="noopener noreferrer">
+            ▶ Μπες στην πιτσαρία
+          </a>
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+</body>
+</html>
