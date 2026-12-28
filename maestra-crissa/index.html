@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Μαθαίνω με τη maestra Crissa!</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: #493b59;
+      text-align: center;
+      background: linear-gradient(
+        135deg, #fff3fa, #f2eaff, #e9f8ff
+      );
+      min-height: 100vh;
+    }
+
+    header {
+      padding: 40px 20px 35px;
+      background: linear-gradient(
+        120deg, #f8dced, #e8ddff, #d9f1ff, #fff0bd
+      );
+    }
+
+    h1 {
+      color: #8646a0;
+      font-size: clamp(28px, 5vw, 44px);
+      margin: 0 0 15px;
+      text-shadow: 1px 2px 3px #ffffff;
+    }
+
+    .intro {
+      font-size: 19px;
+      line-height: 1.6;
+      color: #614b79;
+    }
+
+    .hero {
+      display: block;
+      width: 100%;
+      max-width: 850px;
+      height: auto;
+      margin: 25px auto 0;
+      border-radius: 24px;
+      border: 6px solid white;
+      box-shadow: 0 8px 25px #a47ca044;
+    }
+
+    main {
+      max-width: 1150px;
+      margin: auto;
+      padding: 40px 20px 55px;
+    }
+
+    .section-title {
+      font-size: 29px;
+      color: #8646a0;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns:
+        repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+      gap: 24px;
+      margin-top: 30px;
+    }
+
+    .card {
+      background: #ffffffee;
+      padding: 28px 22px;
+      border-radius: 24px;
+      border-top: 8px solid #e7b8d5;
+      box-shadow: 0 6px 20px #b29ab533;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 10px 25px #b29ab555;
+    }
+
+    .card:nth-child(2) {
+      border-top-color: #c8b1ef;
+    }
+
+    .card:nth-child(3) {
+      border-top-color: #a5ddec;
+    }
+
+    .card:nth-child(4) {
+      border-top-color: #f4d37c;
+    }
+
+    .card:nth-child(5) {
+      border-top-color: #b7dfc3;
+    }
+
+    .card h2 {
+      font-size: 23px;
+      line-height: 1.5;
+      margin: 10px 0;
+    }
+
+    .italian {
+      color: #8646a0;
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+    .description {
+      line-height: 1.6;
+      color: #614b79;
+      margin-bottom: 24px;
+    }
+
+    .symbol {
+      font-size: 48px;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 14px 25px;
+      border-radius: 14px;
+      background: #8651a5;
+      color: white;
+      font-size: 17px;
+      font-weight: bold;
+      text-decoration: none;
+      transition: background 0.2s;
+    }
+
+    .button:hover,
+    .button:focus-visible {
+      background: #653783;
+    }
+
+    .coming-soon {
+      background: #eee5f5;
+      color: #695878;
+      padding: 14px 25px;
+      border-radius: 14px;
+      font-weight: bold;
+    }
+
+    footer {
+      padding: 25px;
+      background: #eadcf7;
+      color: #754a91;
+      font-weight: bold;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        padding: 25px 15px;
+      }
+
+      .intro {
+        font-size: 17px;
+      }
+
+      .card h2 {
+        font-size: 21px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Μαθαίνω με τη maestra Crissa!</h1>
+
+    <p class="intro">
+      Μαθαίνουμε ιταλικά παίζοντας!<br>
+      Impariamo l'italiano insieme!<br><br>
+      Δωρεάν εκπαιδευτικό υλικό και προετοιμασία ΚΠΓ
+      <br>Επίπεδα A1–A2
+    </p>
+
+    <img
+      class="hero"
+      src="../arxiki-selida/Ιταλικά Ρήματα σε Χαρούμενη Τάξη.png"
+      alt="Η maestra Crissa στην τάξη των Ιταλικών">
+  </header>
+
+  <main>
+
+    <h2 class="section-title">
+      Τι θα μάθουμε σήμερα;
+    </h2>
+
+    <div class="grid">
+
+      <section class="card">
+        <div class="symbol">📚</div>
+        <h2>Απαραίτητο λεξιλόγιο</h2>
+        <div class="italian">Vocabolario</div>
+
+        <p class="description">
+          Μαθαίνουμε χρήσιμες λέξεις και εκφράσεις
+          μέσα από διαδραστικές δραστηριότητες.
+        </p>
+
+        <div class="coming-soon">
+          Σύντομα διαθέσιμο
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="symbol">📝</div>
+        <h2>Γραμματική</h2>
+        <div class="italian">Grammatica</div>
+
+        <p class="description">
+          Μαθαίνουμε τους κανόνες της ιταλικής
+          γραμματικής μέσα από παιχνίδια και ασκήσεις.
+        </p>
+
+        <a class="button" href="../arxiki-selida/">
+          ▶ Ξεκίνα!
+        </a>
+      </section>
+
+      <section class="card">
+        <div class="symbol">✍️</div>
+        <h2>Έκθεση</h2>
+        <div class="italian">Produzione scritta</div>
+
+        <p class="description">
+          Χρήσιμο λεξιλόγιο, δομή κειμένων
+          και εξάσκηση στον γραπτό λόγο.
+        </p>
+
+        <div class="coming-soon">
+          Σύντομα διαθέσιμο
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="symbol">💬</div>
+        <h2>Προφορικά και συνομιλίες</h2>
+        <div class="italian">Produzione orale</div>
+
+        <p class="description">
+          Χρήσιμες εκφράσεις, καθημερινοί διάλογοι
+          και προετοιμασία για τις προφορικές εξετάσεις.
+        </p>
+
+        <div class="coming-soon">
+          Σύντομα διαθέσιμο
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="symbol">🎓</div>
+        <h2>Θέματα εξετάσεων ΚΠΓ</h2>
+        <div class="italian">Past Papers – Prove d'esame</div>
+
+        <p class="description">
+          Αυθεντικά θέματα εξετάσεων ΚΠΓ Ιταλικών
+          σε διαδραστική μορφή, με αυτόματη διόρθωση
+          και βαθμολογία.
+        </p>
+
+        <div class="coming-soon">
+          Σύντομα διαθέσιμο
+        </div>
+      </section>
+
+    </div>
+
+  </main>
+
+  <footer>
+    Μαθαίνουμε μαζί! 💗
+    <br><br>
+    Maestra Crissa
+  </footer>
+
+</body>
+</html>
